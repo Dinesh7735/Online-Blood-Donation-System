@@ -1,0 +1,30 @@
+i.fas{
+	font-size: 300px;
+}
+li.nav-item {
+    /* padding: 1px; */
+    padding-left: 20px!important;
+}
+
+.navbar-brand img{
+    height: 40px;
+    /*image height is 40px*/
+    padding-left: 30px;
+    /*proper alignment of logo*/
+}
+.pt-5 pb-5{
+    background-color: red;
+}
+table td {
+    font-size: .9rem!important;
+    font-weight: 500!important;
+}
+table.table thead th {
+    border-top: none!important;
+    font-weight: 900!important;
+}
+table.table thead th {
+    border-top: none!important;
+    font-weight: 900!important;
+    background-color:red darken-3;
+}

@@ -1,0 +1,46 @@
+body{
+     background-image: url(img/blood1.jpg);
+     background-attachment: fixed;
+}
+.main{
+      max-width: 700px;
+      margin: auto;
+      box-shadow: 0px 5px 5px 5px black;
+      padding: 20px ;
+      box-sizing: border-box;
+
+
+
+      
+}
+.a{
+	width: 100%;
+	margin: auto;
+	box-sizing: border-box;
+	padding: 50px;
+	border-radius: 20px;
+	 /*border: 20px green;*/
+	background-color: white;
+	opacity: 0.9;
+}
+.b{
+	width: 100%;
+	box-sizing: border-box;
+	padding: 15px;
+	border-radius: 20px;
+	margin: 20px auto;
+    /*margin: 0;*/
+}
+label{
+	margin-left: 10px ;
+	font-size: 20px;
+	font-weight:2px;
+	font-family:fantasy; 
+	color: black;
+	/*margin-bottom:20px;*/
+
+}
+.d{
+	size: 200px;
+	background-color: blue;
+}

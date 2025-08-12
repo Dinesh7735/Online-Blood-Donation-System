@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>0nline Blood Donation System</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css" >
+  <!-- Bootstrap core CSS -->
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <!-- Material Design Bootstrap -->
+  <link href="css/mdb.min.css" rel="stylesheet">
+  <!-- Your custom styles (optional) -->
+  <link href="css/style.min.css?ver=2.3" rel="stylesheet">
+</head>
+
+<body>
+<header>
+  <!--Navbar-->
+<nav class="navbar navbar-expand-lg navbar-dark  grey darken-4">
+
+  <!-- Navbar brand -->
+  <div class="container-fluid">
+     <a class="navbar-brand" href="index.html"><img src="img/medical.png"></a>
+     <a class="navbar-brand" href="index.html">Online Blood Donation System</a>
+  <!-- Collapse button -->
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#basicExampleNav"
+    aria-controls="basicExampleNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <!-- Collapsible content -->
+  <div class="collapse navbar-collapse" id="basicExampleNav">
+
+    <!-- Links -->
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="index.html">Home
+          <span class="sr-only">(current)</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="donorindex.html">Donor</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="homepage1.php">Active Donor</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="homepage2.php">Deactive Donor</a>
+      </li>
+      <!-- <li class="nav-item">
+        <a class="nav-link" href="#">Admin</a>
+      </li> -->
+       <li class="nav-item">
+        <a class="nav-link" target="blank" href="admin/login.html">Admin</a>
+      </li>
+      <!-- <li class="nav-item"> -->
+    <form class="form-inline" action="search_donor.php" method="get">
+        <!-- <input class="form-control mr-sm-2" type="text" placeholder="Search Donor" aria-label="Search"> -->
+        <!-- <form action="/action_page.php"> -->
+        <!-- <input type="text" placeholder="Search Blood Group" name="search"> -->
+        <select class="form-control" name="blood_group" style="padding: 0px;" >
+          <option value="A+">A+</option>
+          <option value="A-">A-</option>
+          <option value="B+">B+</option>
+          <option value="B-">B-</option>
+          <option value="AB+">AB+</option>
+          <option value="AB-">AB-</option>
+          <option value="O+">O+</option>
+          <option value="O-">O-</option>
+        </select>
+        <input type="text" placeholder="Search City" name="search_key" class="form-control">  
+        <button type="submit" class="btn btn-danger btn-md">Search</button>
+    </form>
+      </div>
+    </form>
+  
+
+  </div>
+  <!-- Collapsible content -->
+  </div>
+
+</nav>
+<!--/.Navbar-->
+</header>
+<main> 
+ <!--Carousel Wrapper-->
+<div id="carousel-example-2" class="carousel slide carousel-fade" data-ride="carousel">
+  <!--Indicators-->
+  <ol class="carousel-indicators">
+    <li data-target="#carousel-example-2" data-slide-to="0" class="active"></li>
+    <li data-target="#carousel-example-2" data-slide-to="1"></li>
+    <li data-target="#carousel-example-2" data-slide-to="2"></li>
+  </ol>
+  <!--/.Indicators-->
+  <!--Slides-->
+  <div class="carousel-inner" role="listbox">
+    <div class="carousel-item active">
+      <div class="view">
+        <img class="d-block w-100" src="img/blooood.jpg" alt="Responsive image">
+        <div class="mask rgba-black-light"></div>
+      </div>
+      <div class="carousel-caption">
+        <h3 class="h3-responsive">“Opportunities knock the door sometimes, so don’t let it go and donate blood!”</h3>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <!--Mask color-->
+      <div class="view">
+        <img class="d-block w-100" src="img/bloodddd.jpg" alt="Responsive image">
+        <div class="mask rgba-black-strong"></div>
+      </div>
+      <div class="carousel-caption">
+        <h3 class="h3-responsive">“The Blood You Donate Gives Someone Another Chance At Life. One Day That Someone May Be A Close Relative, A Friend, A Loved One—Or Even You.”</h3>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <!--Mask color-->
+      <div class="view">
+        <img class="d-block w-100" src="img/blood1.jpg" alt="Responsive image">
+        <div class="mask rgba-black-slight"></div>
+      </div>
+      <div class="carousel-caption">
+        <h3 class="h3-responsive">“Do you feel you don’t have much to offer? You have the most precious resource of all: the ability to save a life by donating blood! Help share this invaluable gift with someone in need.”</h3>
+      </div>
+    </div>
+  </div>
+  <!--/.Slides-->
+  <!--Controls-->
+  <a class="carousel-control-prev" href="#carousel-example-2" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="sr-only">Previous</span>
+  </a>
+  <a class="carousel-control-next" href="#carousel-example-2" role="button" data-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="sr-only">Next</span>
+  </a>
+  <!--/.Controls-->
+</div>
+<!--/.Carousel Wrapper-->
+<!--Carousel Wrapper-->
+</main>
+<!--Projects section v.1-->
+
+<section>
+
+  <!--Section heading-->
+  <h2 class="text-center h1 py-5">
+    <strong>Benefits Blood Donation</strong>
+  </h2>
+
+  <!--Section description-->
+  <p style="padding: 20px;" ><b>Every three seconds, someone needs a blood transfusion! 20% of recipients are children – many are cancer patients, accident victims or patients undergoing surgery. A small needle prick and a little of your time could transform you into a superhero. Yes, by donating blood you’ll be saving up to three human lives each time you donate! Isn’t it shocking that about 60% of the population are eligible to donate blood, yet less than 4% do!<b></p>
+  <div style="width:98%; padding-left:30px;">
+  <!--Grid row-->
+  <div class="row text-center">
+
+    <!--Grid column-->
+    <div class="col-lg-4 col-md-12 mb-4">
+
+      <!--Featured image-->
+      <div class="view overlay rounded z-depth-1 waves-light" mdbWavesEffect>
+        <!-- <img src="https://mdbootstrap.com/img/Photos/Others/images/58.jpg" class="img-fluid" alt="Sample project image"> -->
+        <img src="img/8.jpg" class="img-fluid" alt="Sample project image">
+        <a>
+          <div class="mask rgba-white-slight" ></div>
+        </a>
+      </div>
+
+      <!--Excerpt-->
+      <mdb-card-body class="mt-3">
+        <h4>
+          <strong>Donating blood reduces your risk of heart disease and cholesterol</strong>
+        </h4>
+        <p >According to studies published in the American Journal of Epidemiology, blood donors are 33% less likely to suffer from cardiovascular disease and 88% less likely to suffer a heart attack. The lowered health risks have to do with iron depletion. 
+        </p>
+      </mdb-card-body>
+
+    </div>
+    <!--Grid column-->
+
+    <!--Grid column-->
+    <div class="col-lg-4 col-md-6 mb-4">
+
+      <!--Featured image-->
+      <div class="view overlay rounded z-depth-1  waves-light" mdbWavesEffect>
+       <!--  <img src="https://mdbootstrap.com/img/Photos/Others/images/58.jpg" class="img-fluid" alt="Sample project image"> -->
+       <img src="img/10.jpg" class="img-fluid" alt="Sample project image">
+        <a>
+          <div class="mask rgba-white-slight"></div>
+        </a>
+      </div>
+
+      <!--Excerpt-->
+      <mdb-card-body class="mt-3">
+        <h4>
+          <strong>Donating blood burns calories</strong>
+        </h4>
+        <p >A one-time blood donation can burn up to 650 calories, as the body has to work hard to replenish itself. Although there are many benefits to donating blood just one time, the people who benefit from blood donations are regular donors. A donor can only give blood every 56 days.
+        </p>
+      </mdb-card-body>
+
+    </div>
+    <!--Grid column-->
+
+    <!--Grid column-->
+    <div class="col-lg-4 col-md-6 mb-4">
+
+      <!--Featured image-->
+      <div class="view overlay rounded z-depth-1  waves-light" mdbWavesEffect>
+        <!-- <img src="https://mdbootstrap.com/img/Photos/Others/images/88.jpg" class="img-fluid" alt="Sample project image"> -->
+        <img src="img/4.jpeg" class="img-fluid" alt="Sample project image">
+        <a>
+          <div class="mask rgba-white-slight"></div>
+        </a>
+      </div>
+
+      <!--Excerpt-->
+      <mdb-card-body class="mt-3">
+        <h4>
+          <strong>Feeling the joy of saving a human life</strong>
+        </h4>
+        <p >Most people donate whole blood. After donation, your blood is separated into its components (red blood cells, platelets and plasma) for distribution to local hospitals – ready to save lives! Go on … donate blood today. Embrace a healthy habit, head over to your local blood centre and give the gift of life.
+        </p>
+      </mdb-card-body>
+
+    </div>
+    <!--Grid column-->
+
+  </div>
+  <!--Grid row-->
+</div> 
+</section>
+<!-- Footer -->
+<footer class="page-footer font-small special-color-dark pt-4">
+
+    <!-- Footer Elements -->
+    <div class="container">
+
+      <!-- Social buttons -->
+      <ul class="list-unstyled list-inline text-center">
+        <li class="list-inline-item">
+          <a class="btn-floating btn-fb mx-1" target="_blank" href="https://www.facebook.com/aditi.meher.733">
+            <i class="fab fa-facebook-f"> </i>
+          </a>
+        </li>
+       
+        <li class="list-inline-item">
+          <a class="btn-floating btn-gplus mx-1" target="_blank" href="https://plus.google.com/116098634978835522949">
+            <i class="fab fa-google-plus-g"> </i>
+          </a>
+        </li>
+        
+        
+      </ul>
+      <!-- Social buttons -->
+
+    </div>
+    <!-- Footer Elements -->
+
+    <!-- Copyright -->
+    <div class="footer-copyright text-center py-3">
+      <a class="nav-link" href="aboutus.html">About Us</a>
+      <a href="https://mdbootstrap.com/education/bootstrap/"></a>
+    </div>
+    <!-- Copyright -->
+
+  </footer>
+  <!-- Footer -->
+<!--/Projects section v.1-->
+  <!-- SCRIPTS -->
+  <!-- JQuery -->
+  <script type="text/javascript" src="js/jquery-3.3.1.min.js"></script>
+  <!-- Bootstrap tooltips -->
+  <script type="text/javascript" src="js/popper.min.js"></script>
+  <!-- Bootstrap core JavaScript -->
+  <script type="text/javascript" src="js/bootstrap.min.js"></script>
+  <!-- MDB core JavaScript -->
+  <script type="text/javascript" src="js/mdb.js"></script>
+
+</body>
+
+</html>
